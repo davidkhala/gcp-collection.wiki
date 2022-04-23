@@ -1,0 +1,1 @@
+- blog: [API compatibility](https://vamsiramakrishnan.medium.com/a-study-on-using-google-cloud-storage-with-the-s3-compatibility-api-324d31b8dfeb)
