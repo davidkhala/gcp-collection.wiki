@@ -6,3 +6,7 @@ Key features
 - automatically sharding the data based on request load and size of the data
 # Customer Reference
 - Uber
+
+# Free-tier
+- Your free trial instance is active for 90 days
+- You can store 10 GB of data to test out key features.
