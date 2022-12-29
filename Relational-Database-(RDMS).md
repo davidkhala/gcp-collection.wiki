@@ -1,2 +1,0 @@
-# Cloud SQL
-# Cloud Spanner
