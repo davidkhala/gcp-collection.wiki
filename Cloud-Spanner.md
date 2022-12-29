@@ -4,6 +4,7 @@ Key features
 - Globally distributed, ACID-compliant
 - provides transparent, synchronous replication
 - automatically sharding the data based on request load and size of the data
+- suitable for mission critical transactional applications.
 # Customer Reference
 - Uber
 
