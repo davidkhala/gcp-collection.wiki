@@ -7,12 +7,13 @@ business intelligence and analytics
 - Looker is **enterprise** platform for business intelligence and analytics, helps organizations build data-rich experiences tailored to their business
 - Looker Studio enables **self-service** business intelligence and ad-hoc reporting and data mashups across 500+ data sets.
 
+Integration with Looker
+- allows users to connect to the Looker semantic model directly from Looker Studio
+- Use cases
+  - Users can blend governed data from Looker with data available from over 500 data sources in Data Studio, to rapidly generate new insights.
 
-## Price
+# Price
 Looker doesn’t publicly release pricing information
 
-
-
-
-## Reference
+# Reference
 https://www.betterbuys.com/bi/looker-vs-tableau/
