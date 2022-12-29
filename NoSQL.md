@@ -3,5 +3,11 @@ Key features
 - Ensure high availability with multi-primary replication in up to 8 regions
 - integration with big data tools like 
   - [Hadoop](https://hadoop.apache.org/)
-  - GCP services: [Dataflow](https://cloud.google.com/dataflow), and [Dataproc](https://cloud.google.com/dataproc).
+  - GCP services: [Dataflow](https://cloud.google.com/dataflow), and [Dataproc]
+- eventual consistency
+
+(https://cloud.google.com/dataproc).
   - Support [HBase API](https://cloud.google.com/bigtable/docs/hbase-bigtable) standard
+- Scalability
+  - horizontal scale: adding Bigtable nodes without any downtime to increase QPS (queries per second)
+  - autoscale
