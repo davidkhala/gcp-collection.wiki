@@ -1,4 +1,3 @@
-# BigTable
 Key features
 - key-value store with consistent, single-digit millisecond latency
 - Ensure high availability with multi-primary replication in up to 8 regions
