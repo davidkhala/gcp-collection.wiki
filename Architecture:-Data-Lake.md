@@ -23,8 +23,7 @@ Warehouse
 - Dataproc and BigQuery
 ## 4. Explore and Visualize
 - [DataLab -> Vertex AI Workbench](https://github.com/davidkhala/gcp-collections/wiki/Vertex-AI-Workbench)
-- Data Studio
-- Looker
+- [Looker & Looker Studio](https://github.com/davidkhala/gcp-collections/wiki/Looker#looker-studio-aka-data-studio)
 - Data Catalog
 
 
