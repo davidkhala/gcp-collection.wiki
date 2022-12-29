@@ -22,7 +22,7 @@ ETL
 Warehouse
 - Dataproc and BigQuery
 ## 4. Explore and Visualize
-- DataLab
+- [DataLab -> Vertex AI Workbench](https://github.com/davidkhala/gcp-collections/wiki/Vertex-AI-Workbench)
 - Data Studio
 - Looker
 - Data Catalog
