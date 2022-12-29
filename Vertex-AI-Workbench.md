@@ -1,3 +1,4 @@
+https://cloud.google.com/vertex-ai/docs/workbench/introduction
 - a Jupyter notebook-based environment
 - Integration: BigQuery, Cloud Storage, Dataproc, Github
 
