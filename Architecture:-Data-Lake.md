@@ -13,9 +13,20 @@ Storage decision tree
 ![image](https://user-images.githubusercontent.com/7227589/209917973-52414b94-5565-42c2-bd66-7095528f4af2.png)
 
 ## 3. Process and Analyze
-ETL 
+Data cleansing and normalize
+- Cloud Dataprep
+
+ETL
 - Dataflow and Cloud Data Fusion for data absorption
+
+Warehouse
+- Dataproc and BigQuery
 ## 4. Explore and Visualize
-- Dataproc and BigQuery for processing data and analytics
+- DataLab
+- Data Studio
+- Looker
+- Data Catalog
+
+
 
 
