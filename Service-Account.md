@@ -19,5 +19,5 @@ predefined roles that allow a principal to impersonate a service account
 - `roles/iam.workloadIdentityUser`: for GKE service account
 
 How to
-- [allow a principal to impersonate all service accounts](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-parent-level)
+- [allow a principal to impersonate multiple service accounts](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-parent-level)
 - [allow a principal to impersonate a single service account](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-sa-level)
