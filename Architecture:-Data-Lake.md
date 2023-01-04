@@ -25,7 +25,7 @@ Warehouse
 ## 4. Explore and Visualize
 - [DataLab -> Vertex AI Workbench](https://github.com/davidkhala/gcp-collections/wiki/Vertex-AI-Workbench)
 - [Looker & Looker Studio](https://github.com/davidkhala/gcp-collections/wiki/Looker#looker-studio-aka-data-studio)
-- Data Catalog
+- Data Catalog in Dataplex
   - predicate-based search experience for metadata associated with a data entry
 
 
