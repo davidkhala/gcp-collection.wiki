@@ -9,7 +9,12 @@
 - the software stack running on the hardware.
   - We use cryptographic signatures for low-level components like the baseboard management controller (BMC), BIOS, bootloader, kernel, and base OS image. These signatures can be validated during each boot|update cycle
   - [Hardware root of trust](https://github.com/davidkhala/gcp-collections/blob/main/README.md#hardware-root-of-trust)
-  - 
+  - We developed automated systems to do the following:
+    - Ensure that servers run up-to-date versions of their software stacks (including security patches).
+Detect and diagnose hardware and software problems.
+Ensure the integrity of the machines and peripherals with verified boot and implicit attestation.
+Ensure that only machines running the intended software and firmware can access credentials that allow them to communicate on the production network.
+Remove or re-allocate machines from service when they're no longer needed.
 # [Service deployment](https://cloud.google.com/docs/security/infrastructure/design#secure-service)
 
 # [Data storage](https://cloud.google.com/docs/security/infrastructure/design#secure-data)
