@@ -23,5 +23,5 @@ How to
 - [allow a principal to impersonate a single service account](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-sa-level)
 ### Attaching(associating) a service account to a resource: the automatical impersonation
 - Immutable: **beside Compute Engine as an exception**, after the resource is created, you cannot change which service account is attached to the resource.
-### [Enabling service account impersonation across projects](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-parent-level)
+### [impersonation across projects](https://cloud.google.com/iam/docs/impersonating-service-accounts#impersonate-parent-level)
 - It is not a best practice, since it breaks the project isolation principal. 
