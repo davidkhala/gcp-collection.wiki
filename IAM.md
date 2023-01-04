@@ -10,5 +10,5 @@ principal identifier is typically an email address.
 - A role is a collection of permissions.
 - Permissions determine what operations are allowed on a resource. 
 # Policy
-- The policy is a collection of role bindings that bind one or more principals to individual roles. 
-- define who (principal) has what type of access (role) on a resource
+- The _allow_ policy is a collection of role bindings that bind one or more principals to individual roles. 
+- define who (principal) has what type of access (role) on a resource, you need to create an _allow_ policy and attach it to the resource
