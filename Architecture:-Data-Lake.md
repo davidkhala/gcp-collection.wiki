@@ -15,7 +15,7 @@ Storage decision tree
 ## 3. Process and Analyze
 Data cleansing and normalize
 - Cloud Dataprep
-
+- Data Catalog for data harvest
 ETL
 - Dataflow and Cloud Data Fusion for data absorption
 
