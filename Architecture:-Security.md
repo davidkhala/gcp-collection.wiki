@@ -8,9 +8,8 @@
   - We design custom chips, including hardware security chip [Titan](https://cloud.google.com/blog/products/identity-security/titan-in-depth-security-in-plaintext)
 - the software stack running on the hardware.
   - We use cryptographic signatures for low-level components like the baseboard management controller (BMC), BIOS, bootloader, kernel, and base OS image. These signatures can be validated during each boot|update cycle
-  - **hardware root of trust**
-    - The first integrity check for Google servers uses a hardware root of trust.
-    - Each server in the data center has its own unique identity. This identity can be tied to the hardware root of trust and the software with which the machine boots
+  - [Hardware root of trust](https://github.com/davidkhala/gcp-collections/blob/main/README.md#hardware-root-of-trust)
+  - 
 # [Service deployment](https://cloud.google.com/docs/security/infrastructure/design#secure-service)
 
 # [Data storage](https://cloud.google.com/docs/security/infrastructure/design#secure-data)
