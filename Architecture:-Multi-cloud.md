@@ -9,5 +9,8 @@
   - configure redundant FastConnect circuits in OCI
 ![image](https://user-images.githubusercontent.com/7227589/211561842-16adacc3-15f2-440d-941c-443d9aa0a3e8.png)
 
+Data migration from OCI
+- There is no native GoldenGate adapter for Cloud Spanner
+  - Workaround: use Confluent as buffer. In this configuration, we used OGG 21c to extract data from ADW and the OGG Big Data Adapter, and we used Kafka Connect to connect to Cloud Spanner.
 
 
