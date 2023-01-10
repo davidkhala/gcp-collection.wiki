@@ -13,4 +13,8 @@ Data migration from OCI
 - There is no native GoldenGate adapter for Cloud Spanner
   - Workaround: use Confluent as buffer. In this configuration, we used OGG 21c to extract data from ADW and the OGG Big Data Adapter, and we used Kafka Connect to connect to Cloud Spanner.
 
+# Multi-cloud monitoring 
+- based on tools suite: Prometheus, OpenTelemetry, and Grafana
+- create a unified dashboard that monitors components across clouds.
+
 
