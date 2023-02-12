@@ -4,3 +4,4 @@
 - [BigQuery](https://github.com/davidkhala/gcp-collections/tree/main/bigQuery)
 # NoSQL
 - [Cloud BigTable](https://github.com/davidkhala/gcp-collections/wiki/Cloud-BigTable)
+- [Firestore, DataStore](https://github.com/davidkhala/gcp-collections/tree/main/firestore)
