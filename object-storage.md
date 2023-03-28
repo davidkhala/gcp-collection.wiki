@@ -1,4 +1,5 @@
 - blog: [API compatibility](https://vamsiramakrishnan.medium.com/a-study-on-using-google-cloud-storage-with-the-s3-compatibility-api-324d31b8dfeb)
+# [make public access](https://cloud.google.com/storage/docs/access-control/making-data-public)
 
 # Coldline storage
 
