@@ -15,9 +15,11 @@ E series (E2)
 - micro-services
 - virtual desktop
 - dev environment
+
 N series (N2, N2D, Tau T2D, N1)
 - Cache
 - Media/streaming
+
 Tau T2A
 - Embedded systems development
 - CI/CD on Arm Development
