@@ -16,3 +16,4 @@ Tau T2A
 - Android development
 # VM Backup
 Use service **Machine images** 
+- Price: $0.07 GB per month (asia-east2)
