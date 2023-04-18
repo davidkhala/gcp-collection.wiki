@@ -7,5 +7,6 @@ Price per GB
 - $1
 
 ## Price warning
-- By enabling discovery, new tables that match your filters and conditions will automatically be profiled. 
-- The speed at which resources will be profiled and billed will depend on machine capacity.
+> By enabling discovery, new tables that match your filters and conditions will automatically be profiled. 
+
+> The speed at which resources will be profiled and billed will depend on machine capacity.
