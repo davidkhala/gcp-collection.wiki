@@ -1,0 +1,1 @@
+- [Google Cloud Official Icons & Solution Architectures](https://docs.google.com/presentation/d/1fD1AwQo4E9Un6012zyPEb7NvUAGlzF6L-vo5DbUe4NQ/edit#slide=id.ga472c7d3d1_3_834)
