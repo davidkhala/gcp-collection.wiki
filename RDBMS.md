@@ -1,6 +1,9 @@
 # Cloud SQL
 Fully managed relational database service for MySQL, PostgreSQL, and SQL Server
-- Compete with AWS RDS 
+- Compete with AWS RDS
+# HA, DR, BACKUP
+- [HA](https://cloud.google.com/sql/docs/mysql/configure-ha)
+
 
 # AlloyDB
 - a global database, powered by **Private services access connection** and default VPC network peering, is visible to all resource inside network
