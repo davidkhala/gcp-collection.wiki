@@ -19,4 +19,6 @@ Tau T2A
 Use service **Machine images** 
 - Price: $0.07 GB per month (asia-east2)
 # persist disk
-- disk-types: `hyperdisk-extreme`, `local-ssd`, `pd-balanced`, `pd-extreme`, `pd-ssd`, `pd-standard`
+
+- [disk-types](https://cloud.google.com/compute/docs/disks#disk-types): `hyperdisk-extreme`, `local-ssd`, `pd-balanced`, `pd-extreme`, `pd-ssd`, `pd-standard`
+- 
