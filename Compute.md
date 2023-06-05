@@ -18,3 +18,5 @@ Tau T2A
 # VM Backup
 Use service **Machine images** 
 - Price: $0.07 GB per month (asia-east2)
+# persist disk
+- disk-types: `hyperdisk-extreme`, `local-ssd`, `pd-balanced`, `pd-extreme`, `pd-ssd`, `pd-standard`
