@@ -14,7 +14,7 @@ principal identifier is typically an email address.
 # Policy
 - The _allow_ policy is a collection of role bindings that bind one or more principals to individual roles. 
 - define who (principal) has what type of access (role) on a resource, you need to create an _allow_ policy and attach it to the resource
-# [Access sscope](https://cloud.google.com/compute/docs/access/service-accounts?&_ga=2.135801911.-744265729.1615984755#accesscopesiam)
+# [Access scope](https://cloud.google.com/compute/docs/access/service-accounts?&_ga=2.135801911.-744265729.1615984755#accesscopesiam)
 - It is considered as legacy
 - It has effect if you have enabled the related API on the project
 - The default scope is not best practise, use `Allow full access to all Cloud APIs` as best practise
