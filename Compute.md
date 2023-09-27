@@ -1,14 +1,17 @@
 # App Engine
 - [Deploy React.js](https://www.codingdeft.com/posts/react-deploy-google-cloud-app-engine/)
 # [Machine series](https://cloud.google.com/compute/docs/general-purpose-machines)
-E series (E2)
+## E series (E2)
 - micro-services
 - virtual desktop
 - dev environment
 
-N series (N2, N2D, Tau T2D, N1)
-- Cache
-- Media/streaming
+## N series (N2, N2D, Tau T2D, N1)
+Usecases: Cache, Media/streaming
+### N1
+[standard](https://cloud.google.com/compute/docs/general-purpose-machines#n1-standard)
+
+
 
 Tau T2A
 - Embedded systems development
