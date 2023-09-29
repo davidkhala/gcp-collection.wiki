@@ -1,6 +1,8 @@
 # App Engine
 - [Deploy React.js](https://www.codingdeft.com/posts/react-deploy-google-cloud-app-engine/)
 # [Machine series](https://cloud.google.com/compute/docs/general-purpose-machines)
+## C series (C2)
+C2 machine types run on a newer platform, is more powerful for compute-intensive workloads
 ## E series (E2)
 - micro-services
 - virtual desktop
