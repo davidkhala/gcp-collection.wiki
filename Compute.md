@@ -14,10 +14,12 @@ C2 machine types run on a newer platform, is more powerful for compute-intensive
 Usecases: Cache, Media/streaming
 ### N1
 [standard](https://cloud.google.com/compute/docs/general-purpose-machines#n1-standard)
+- quota: no limite
+### N2
+- quota: 8 vCPUs per region
 
 
-
-Tau T2A
+### Tau T2A
 - Embedded systems development
 - CI/CD on Arm Development
 - Video and image encoding/transcoding
