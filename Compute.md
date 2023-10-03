@@ -1,3 +1,5 @@
+
+[global, regional, zonal resources](https://cloud.google.com/compute/docs/regions-zones/global-regional-zonal-resources)
 # App Engine
 - [Deploy React.js](https://www.codingdeft.com/posts/react-deploy-google-cloud-app-engine/)
 # [Machine series](https://cloud.google.com/compute/docs/general-purpose-machines)
