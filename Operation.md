@@ -3,5 +3,6 @@ Integrated monitoring, logging, and trace managed services for applications and 
 - Use cases: unified operation with AWS.
 - Each GCP project can only be associated with one Stackdriver account
   - Workaround 1: set up one Stackdriver account per GCP project. 
-  - Workaround 2: have a central Stackdriver account monitoring multiple GCP projects. Within one Stackdriver account, users would have access to the same 
-dashboard and other resources
+  - Workaround 2: have a central Stackdriver account monitoring multiple GCP projects. Within one Stackdriver account, users would have access to the same dashboard and other resources
+
+## [managed-prometheus](https://cloud.google.com/stackdriver/docs/managed-prometheus)
