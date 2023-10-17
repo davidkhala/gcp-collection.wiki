@@ -8,6 +8,11 @@ A principal can be a
 - a Google Workspace account or Cloud Identity domain that can access a resource. 
 
 principal identifier is typically an email address.
+## Group
+https://cloud.google.com/iam/docs/groups-in-cloud-console
+
+Permissions to create, view, edit, and delete groups, are **managed by Google Workspace, not IAM**.
+
 # Role
 - A role is a collection of permissions.
 - Permissions determine what operations are allowed on a resource. 
