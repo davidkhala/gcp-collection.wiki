@@ -9,6 +9,11 @@ Compared to User Account
 - Service accounts do not have passwords, and cannot log in via browsers or cookies.
 - Service accounts are associated with [public/private RSA key pairs](https://cloud.google.com/iam/docs/service-accounts#key-types) that are used for multiple purposes, such as signing data.
 - You can let other users or service accounts impersonate (simulate) a service account.
+## Lifecycle
+**Project locked**: Each service account is located in a project. After you create a service account, you cannot move it to a different project.
+- When a service account is in one project, and it accesses a resource in another project, you usually must [enable the API](https://cloud.google.com/apis/docs/getting-started?authuser=1#enabling_apis) for that resource in **both** projects.
+
+
 ## Service account impersonation
 predefined roles that allow a principal to impersonate a service account
 - Service Account User `roles/iam.serviceAccountUser`
