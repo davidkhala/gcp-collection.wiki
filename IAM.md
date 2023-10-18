@@ -4,6 +4,9 @@
 # Cloud Identity
 Cloud Identity is an Identity as a Service (IDaaS) solution that centrally manages users and groups
 
+Cloud Identity offers a free edition and a premium edition.
+## Free edition
+By default, the free edition of Cloud Identity provides 50 user licenses. And the free license can be applied by request with no
 
 # Principal
 A principal can be a 
