@@ -24,10 +24,11 @@ Group is a member group. This feature requires an organization
 - Permissions to create, view, edit, and delete groups, are **managed by Google Workspace, not IAM**.
 - Managed in organization layer, not project layer
 ## User
-User can be a 
-- principal in IAM.
-  - Invitation will be sent to principal as email.
-- Member of Group
+User can be a Principal in IAM or Member of Group
+- Invitation will be sent to Principal as email.
+- There is no direct way to fetch all users within an org
+  - https://medium.com/gdgcloudsantiago/how-to-track-active-users-in-google-cloud-platform-gcp-2b65b9191e8
+
 # Role
 - A role is a collection of permissions.
 - Permissions determine what operations are allowed on a resource. 
