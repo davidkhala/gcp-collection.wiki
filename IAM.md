@@ -20,9 +20,10 @@ A principal can be a
 principal identifier is typically an email address.
 ## Group
 https://cloud.google.com/iam/docs/groups-in-cloud-console
-This feature requires an organization
+Group is a user group. This feature requires an organization
 - Permissions to create, view, edit, and delete groups, are **managed by Google Workspace, not IAM**.
-
+- Managed in organization layer, not project layer
+## User
 # Role
 - A role is a collection of permissions.
 - Permissions determine what operations are allowed on a resource. 
