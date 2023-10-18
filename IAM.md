@@ -9,7 +9,7 @@ Cloud Identity offers a free edition and a premium edition.
 By default, the free edition of Cloud Identity provides 50 user licenses. And the free license can be applied by request with no
 
 # Principal
-A principal can be a 
+A principal can be a
 - Google Account (for end users)
 - a service account (for applications and compute workloads)
   - Use service account for instance principal purpose
@@ -20,10 +20,14 @@ A principal can be a
 principal identifier is typically an email address.
 ## Group
 https://cloud.google.com/iam/docs/groups-in-cloud-console
-Group is a user group. This feature requires an organization
+Group is a member group. This feature requires an organization
 - Permissions to create, view, edit, and delete groups, are **managed by Google Workspace, not IAM**.
 - Managed in organization layer, not project layer
 ## User
+User can be a 
+- principal in IAM.
+  - Invitation will be sent to principal as email.
+- Member of Group
 # Role
 - A role is a collection of permissions.
 - Permissions determine what operations are allowed on a resource. 
