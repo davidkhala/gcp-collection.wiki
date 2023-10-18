@@ -1,6 +1,8 @@
+
 # Workspace
 - Because Workspace offers more features than Cloud Identity, it is also more costly per license.
-
+# Cloud Identity
+Cloud Identity is an Identity as a Service (IDaaS) solution that centrally manages users and groups
 
 
 # Principal
