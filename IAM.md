@@ -1,3 +1,8 @@
+# Workspace
+- Because Workspace offers more features than Cloud Identity, it is also more costly per license.
+
+
+
 # Principal
 A principal can be a 
 - Google Account (for end users)
