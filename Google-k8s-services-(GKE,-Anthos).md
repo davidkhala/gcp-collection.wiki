@@ -8,6 +8,7 @@ HADR
 [Deployment options and feature table](https://cloud.google.com/anthos/deployment-options)
 - rely on VMWare
   - https://cloud.google.com/anthos/clusters/docs/on-prem/latest/concepts/high-availability-disaster-recovery
+- Contact Google support for help in deciding the best course of action.
 ## [On Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
 it includes
 - Anthos VM Runtime
