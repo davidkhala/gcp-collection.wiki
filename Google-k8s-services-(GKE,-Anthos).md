@@ -1,6 +1,9 @@
 # Anthos
-
-
+## On BM
+it includes
+- Anthos VM Runtime
+- lightweight secure connections to Google APIs
+- On-prem admin control plane software: you must install some admin and control plane software in addition to the GKE software. The software that runs in your data center is downloaded as part of the installation and upgrade processes.
 # GKE
 ## GKE Standard
 Regional cluster (recommended)
