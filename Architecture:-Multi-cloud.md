@@ -17,5 +17,8 @@ Data migration from OCI
 - based on tools suite: Prometheus, OpenTelemetry, and Grafana
 - create a unified dashboard that monitors components across clouds.
 
+# Reference
+[anthos-hybrid](https://cloud.google.com/anthos/docs/architecture/anthos-hybrid-environment)
+
 
 
