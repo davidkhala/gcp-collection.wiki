@@ -1,5 +1,5 @@
 # Anthos
-## On BM
+## [On Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
 it includes
 - Anthos VM Runtime
 - lightweight secure connections to Google APIs
