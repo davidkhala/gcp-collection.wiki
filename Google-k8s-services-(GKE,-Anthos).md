@@ -2,6 +2,9 @@
 Fleet: a logical grouping of Kubernetes clusters
 - All Anthos clusters are member of Fleet.
 
+HADR
+- backup and recovery
+  - only for cluster config (etcd store) https://cloud.google.com/anthos/clusters/docs/on-prem/latest/how-to/back-up-user-cluster
 [Deployment options and feature table](https://cloud.google.com/anthos/deployment-options)
 
 ## [On Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
