@@ -1,9 +1,15 @@
-# Anthos
+# Anthos: GKE Enterprise
+Fleet: a logical grouping of Kubernetes clusters
+- All Anthos clusters are member of Fleet.
 ## [On Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
 it includes
 - Anthos VM Runtime
 - lightweight secure connections to Google APIs
 - On-prem admin control plane software: you must install some admin and control plane software in addition to the GKE software. The software that runs in your data center is downloaded as part of the installation and upgrade processes.
+![image](https://github.com/davidkhala/gcp-collections/assets/7227589/0d17fda4-d366-49d0-8434-008016c18d77)
+- The admin cluster consists of 1+ control plane nodes
+- Each user cluster consists of 1+ control plane node and 1+ worker node.
+
 # GKE
 ## GKE Standard
 Regional cluster (recommended)
