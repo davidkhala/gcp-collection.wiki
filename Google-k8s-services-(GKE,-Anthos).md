@@ -1,6 +1,9 @@
 # Anthos: GKE Enterprise
 Fleet: a logical grouping of Kubernetes clusters
 - All Anthos clusters are member of Fleet.
+
+[Deployment options and feature table](https://cloud.google.com/anthos/deployment-options)
+
 ## [On Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
 it includes
 - Anthos VM Runtime
