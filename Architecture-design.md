@@ -1,4 +1,4 @@
-# Product icons for architectural diagrams
+# [Product icons for architectural diagrams](https://cloud.google.com/icons)
 [Developer cheat sheet](https://googlecloudcheatsheet.withgoogle.com/): Google Cloud products, features, and services
 - Tab: Map View | List View
 - Maintained in [Github](https://github.com/priyankavergadia/google-cloud-4-words#the-google-cloud-developers-cheat-sheet)
