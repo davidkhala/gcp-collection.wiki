@@ -6,7 +6,18 @@ including an predictive analytics runtime and core runtime
 ![image](https://github.com/davidkhala/gcp-collections/assets/7227589/33e071df-1e92-43d0-bed8-8ee298caaee2)
 - Subscript to API product
 - Topup balance into wallet
-- Manage Rate Plan for API product
+### Manage Rate Plan for API product
+Using rate plans, API product owners can monetize their API products by the following configurable items:
+- Billing account model
+- Currency used for billing
+- Initial setup fees for using an API product
+- Consumption-based charges for using an API product
+- Any recurring fees not based on consumption, such as monthly fees for access to your API product
+- Time interval during which the rate plan is in effect for an API product (rate plan activation and expiration times)
+- Revenue sharing with developer partners
+
+Immutable configurable items
+- Frequency at which customers are billed (monthly only) 
 
 ## API Analytic
 ![image](https://github.com/davidkhala/gcp-collections/assets/7227589/316bb35e-ea8d-4643-9549-52328f6c2c22)
