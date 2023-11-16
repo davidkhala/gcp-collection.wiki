@@ -4,6 +4,8 @@ including an predictive analytics runtime and core runtime
 - provision time: 45 minutes
 
 ## API Analytic
+It helps your API team improve their APIs and helps app developers improve their apps
+
 Usecases: Analytics help you answer common questions
 - How is my API traffic trending over time?
 - Which API methods are most popular?
