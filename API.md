@@ -15,3 +15,8 @@ Usecases: Analytics help you answer common questions
 - When is API response time fastest? Slowest?
 - Geographically, where do I see the most API traffic?
 - How much revenue did your transactions generate?
+Personel benefits
+- API Team - The API team is tapping into internal systems to create interesting APIs. The API team wants to know how the API program is doing overall, how individual APIs are doing, and how to improve their APIs.
+- App Developers - By sharing analytics information with app developers, you get better apps. These developers are innovating with your API and building creative apps that help drive revenue to your enterprise. Analytics help app developers know how their apps are doing and how much they are contributing to the bottom line of your enterprise. App developers want to know how they can improve their apps.
+- Ops Team - The operations team wants to understand traffic patterns and anticipate when to add backend resources or make other critical adjustments.
+- Business Owner - The business owner wants to see how their API investment is paying off and where to invest API dollars in the future.
