@@ -3,7 +3,10 @@
 including an predictive analytics runtime and core runtime
 - provision time: 45 minutes
 ## Monetization
-
+![image](https://github.com/davidkhala/gcp-collections/assets/7227589/33e071df-1e92-43d0-bed8-8ee298caaee2)
+- Subscript to API product
+- Topup balance into wallet
+- Manage Rate Plan for API product
 
 ## API Analytic
 ![image](https://github.com/davidkhala/gcp-collections/assets/7227589/316bb35e-ea8d-4643-9549-52328f6c2c22)
