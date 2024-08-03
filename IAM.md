@@ -8,6 +8,9 @@ Cloud Identity offers a free edition and a premium edition.
 ## Free edition
 By default, the free edition of Cloud Identity provides 50 user licenses. And the free license can be applied by request with no
 
+- [Sign Up](https://workspace.google.com/gcpidentity/signup?sku=identitybasic)
+
+
 # Principal
 A principal can be a
 - Google Account (for end users)
