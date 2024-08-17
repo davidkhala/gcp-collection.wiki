@@ -9,3 +9,7 @@ https://medium.com/google-cloud/google-pub-sub-lite-for-kafka-users-dec8a7cfc5e5
 
 https://cloud.google.com/pubsub/lite/docs/kafka
 
+
+# Limit
+https://cloud.google.com/pubsub/docs/resource-location-restriction failed on personal GCP
+- `You need to select a resource under an organization to manage policies.`
