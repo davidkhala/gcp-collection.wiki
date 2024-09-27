@@ -1,6 +1,8 @@
 # Vertex AI
 无代码的AI 平台， 集成之前谷歌云已有的机器学习API
-- Released in I/O 2021 
+- Released in I/O 2021
+- Include Gemini API?
+
 
 # Vertex AI Workbench
 https://cloud.google.com/vertex-ai/docs/workbench/introduction
