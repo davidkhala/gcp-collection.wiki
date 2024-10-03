@@ -18,3 +18,5 @@ https://cloud.google.com/vertex-ai/docs/workbench/introduction
 - you can sync your notebook with a GitHub repository
 ## DataLab is deprecated
 Recommend to [migrate to Vertex AI Workbench](https://cloud.google.com/datalab/docs/resources/troubleshooting#migrate)
+
+# [Vertex AI Studio](https://console.cloud.google.com/vertex-ai/studio)
