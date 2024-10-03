@@ -1,3 +1,4 @@
+https://github.com/davidkhala/google/wiki/Gemini
 # [Gemini for GCP](https://cloud.google.com/gemini/docs/overview)
 Gemini for Google Cloud is embedded in many Google Cloud products.
 
