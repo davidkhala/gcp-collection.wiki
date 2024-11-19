@@ -6,6 +6,11 @@ Welcome to the gcp-collections wiki!
 - building blocks Google Search and Gmail. 
 # [Events](https://cloud.google.com/eventarc/docs/reference/supported-events)
 - 
+# Certificate
+
+[Renewal policy](https://support.google.com/cloud-certification/answer/9907853?hl=en)
+- You need to recertification strictly within 60d before and 30d after expiry
+- You will receive a 50% discount code 
 # Billing
 You can find those payment receipts in the `Payments:Transactions` page of the Google Cloud console.
 
