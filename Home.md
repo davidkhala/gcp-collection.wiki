@@ -1,11 +1,7 @@
 Welcome to the gcp-collections wiki!
 
-# Storage
-[Colossus](https://cloud.google.com/blog/products/storage-data-transfer/a-peek-behind-colossus-googles-file-system)
-- Google’s foundational distributed file system
-- building blocks Google Search and Gmail. 
 # [Events](https://cloud.google.com/eventarc/docs/reference/supported-events)
-- 
+
 # Certificate
 
 [Renewal policy](https://support.google.com/cloud-certification/answer/9907853?hl=en)
