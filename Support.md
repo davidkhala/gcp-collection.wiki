@@ -1,4 +1,4 @@
-An Organization resource is required to purchase any Support offering
+An [Organization resource](https://github.com/davidkhala/gcp-collections/wiki/Project,-Folder-and-Organization-Resource#organization) is required to purchase any Support offering
 - You need to have a domain
 - You need to create Cloud Identity based on domain DNS record AuthN
 - You need to use new admin@davidkhala.org to login another cloud environment
