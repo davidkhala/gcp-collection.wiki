@@ -9,7 +9,7 @@ Relational Database (RDMS)
 NoSQL
 - [Cloud BigTable](https://github.com/davidkhala/gcp-collections/wiki/Cloud-BigTable)
 - [Firestore, DataStore](https://github.com/davidkhala/gcp-collections/tree/main/firestore)
-- [Pub/Sub]()
+- [Pub/Sub](https://github.com/davidkhala/gcp-collections/wiki/Pub-Sub)
 
 # [Events](https://cloud.google.com/eventarc/docs/reference/supported-events)
 
