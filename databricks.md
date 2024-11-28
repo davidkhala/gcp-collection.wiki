@@ -1,5 +1,7 @@
+[Account console](accounts.gcp.databricks.com)
+
 # Databricks
-https://accounts.gcp.databricks.com/workspaces
+
 
 Not available in Hongkong region `asia-east2`
 - Asia available region: `asia-northeast1` Tokyo, `asia-south1` Mumbai, `asia-southeast1` Singapore. 
