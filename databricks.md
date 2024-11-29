@@ -9,3 +9,6 @@ Not available in Hongkong region `asia-east2`
 ## Provision
 - Workspace name cannot be `databricks`. It is a reserved
 - Personal Compute Cluster create/start time: 25 minutes
+
+## Compute
+- No serverless compute for notebook
