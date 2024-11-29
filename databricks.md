@@ -1,4 +1,4 @@
-[Account console](accounts.gcp.databricks.com)
+[Account console](https://accounts.gcp.databricks.com)
 
 # Databricks
 
