@@ -7,5 +7,5 @@ Not available in Hongkong region `asia-east2`
 - Asia available region: `asia-northeast1` Tokyo, `asia-south1` Mumbai, `asia-southeast1` Singapore. 
 
 ## Provision
-- Workspace provision take time
+- Workspace name cannot be `databricks`. It is a reserved
 - Personal Compute Cluster create/start time: 25 minutes
