@@ -7,7 +7,7 @@ Design by Google research
 - sparse table, support billions of rows and thousands of columns
 - Ensure high availability with multi-primary replication in up to 8 regions
 - integration with big data tools like 
-  - [Hadoop](https://hadoop.apache.org/)
+  - [Hadoop](https://github.com/davidkhala/hadoop)
   - GCP services: [Dataflow](https://cloud.google.com/dataflow), and [Dataproc](https://cloud.google.com/dataproc)
   - Support [HBase API](https://cloud.google.com/bigtable/docs/hbase-bigtable) standard
 - eventual consistency  
