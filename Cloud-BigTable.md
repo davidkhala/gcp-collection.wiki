@@ -1,3 +1,5 @@
+Design by Google research
+- [Bigtable: A Distributed Storage System for Structured Data](https://research.google.com/archive/bigtable.html)
 ## Key features
 - key-value store with consistent, single-digit millisecond latency
 - sparse table, support billions of rows and thousands of columns
