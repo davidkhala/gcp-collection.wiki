@@ -1,5 +1,7 @@
 Design by Google research
 - [Bigtable: A Distributed Storage System for Structured Data](https://research.google.com/archive/bigtable.html)
+- Shared design with HBase
+
 ## Key features
 - key-value store with consistent, single-digit millisecond latency
 - sparse table, support billions of rows and thousands of columns
@@ -12,4 +14,3 @@ Design by Google research
 - Scalability
   - horizontal scale: adding Bigtable nodes without any downtime to increase QPS (queries per second)
   - autoscale
-
