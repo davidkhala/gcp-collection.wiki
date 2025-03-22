@@ -1,4 +1,5 @@
 [History](https://towardsdatascience.com/bigquery-the-unlikely-birth-of-a-cloud-juggernaut-b5ad476525b7)
+- announced in May 2010 at Google I/O
 
 [Compete with Redshift](https://aws.amazon.com/cn/blogs/big-data/fact-or-fiction-google-big-query-outperforms-amazon-redshift-as-an-enterprise-data-warehouse/)
 
@@ -8,4 +9,5 @@ Denormalize Design: BigQuery is designed to store one large denormalized table.
 - less Join
 - No primary key, unique key or index column
 
-Dremel is its query engine
+Based on Google's internal Dremel query engine
+- enabled quick queries across trillions of rows of data
