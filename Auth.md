@@ -1,2 +1,2 @@
 - Most Google Cloud APIs also support anonymous access to public data using API keys. However, API keys only identify the application, not the principal. When using API keys, the principal must be authenticated by other means.
-- GitHub secrets: you can paste `private_key` value as-is into GitHub UI. Line break `\n` don't need to be decoded.
+- GitHub secrets: you cannot paste `private_key` value as-is into GitHub UI. Line break char `\n` need to be decoded.
