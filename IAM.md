@@ -21,8 +21,8 @@ A principal can be a
 - a Google Workspace account or Cloud Identity domain that can access a resource. 
 
 principal identifier is typically an email address.
-## Group
-https://cloud.google.com/iam/docs/groups-in-cloud-console
+## [Group](https://cloud.google.com/iam/docs/groups-in-cloud-console)
+
 Group is a member group. This feature requires an organization
 - Permissions to create, view, edit, and delete groups, are **managed by Google Workspace, not IAM**.
 - Managed in organization layer, not project layer
