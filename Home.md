@@ -1,4 +1,18 @@
 Welcome to the gcp-collections wiki!
+# Google Cloud Competitive Differentiators
+[Industry-leading AI and machine learning](https://cloud.google.com/vertex-ai)
+
+[Open source focus](https://cloud.google.com/anthos)
+
+[Global infrastructure and network](https://cloud.google.com/why-google-cloud/)
+
+[Innovative storage solutions](https://cloud.google.com/storage)
+
+[Serverless computing](https://cloud.google.com/functions)
+
+[Strong data analytics capabilities](https://cloud.google.com/bigquery)
+
+[Commitment to sustainability](https://sustainability.google/)
 
 # Wiki page index
 [GCP Support](https://github.com/davidkhala/gcp-collections/wiki/Support)
