@@ -27,3 +27,5 @@ To create your own generative AI application
 Recommend to [migrate to Vertex AI Workbench](https://cloud.google.com/datalab/docs/resources/troubleshooting#migrate)
 
 # [Vertex AI Studio](https://console.cloud.google.com/vertex-ai/studio)
+- rebranded as Studio in Agent Platform
+  - https://console.cloud.google.com/agent-platform/studio/multimodal
