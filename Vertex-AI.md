@@ -9,10 +9,14 @@ To create your own generative AI application
 
 
 # Vertex AI Workbench
-https://cloud.google.com/vertex-ai/docs/workbench/introduction
+
 - a Jupyter notebook-based environment
   - similar to Colab Enterprise, but more integration with other GCP services and less notebook collaboration
 - Integration: BigQuery, Cloud Storage, Dataproc, Github
+- rebranded as Notebooks
+  - [new doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/overview)
+- [doc](https://cloud.google.com/vertex-ai/docs/workbench/introduction)
+
 
 ## Key Features
 - Schedule support: Automate recurring updates to your model by using scheduled executions of your notebook's code.
