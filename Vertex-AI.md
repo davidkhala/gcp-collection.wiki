@@ -3,6 +3,7 @@
 - Released in I/O 2021
 - > Vertex AI is transitioning to become part of Gemini Enterprise Agent Platform
   - aka. Agent Platform
+  - [new doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform)
 # [Generative AI on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/overview)
 To create your own generative AI application
 
