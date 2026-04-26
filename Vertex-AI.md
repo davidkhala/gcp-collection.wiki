@@ -1,7 +1,8 @@
 
 无代码的AI 平台， 集成之前谷歌云已有的机器学习API
 - Released in I/O 2021
-
+- > Vertex AI is transitioning to become part of Gemini Enterprise Agent Platform
+  - aka. Agent Platform
 # [Generative AI on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/overview)
 To create your own generative AI application
 
