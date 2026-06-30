@@ -1,4 +1,4 @@
-- databricks
-- dataproc
-- dataflow
-- data fushion
+- [databricks on gcp](https://github.com/davidkhala/gcp-collection/tree/main/data/bricks)
+- [dataproc](https://github.com/davidkhala/gcp-collection/tree/main/data/proc)
+- [dataflow](https://github.com/davidkhala/gcp-collection/tree/main/data/flow)
+- [data fushion](https://github.com/davidkhala/gcp-collection/tree/main/data/fusion)
