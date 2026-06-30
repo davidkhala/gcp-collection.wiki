@@ -5,3 +5,8 @@ Break free from data silos with Dataplex’s intelligent data fabric that enable
 > Data Catalog is deprecated and will be discontinued on June 1, 2026. For steps to transition your Data Catalog users, workloads, and content to Knowledge Catalog (formerly Dataplex Universal Catalog), see [Transition from Data Catalog to Knowledge Catalog](https://docs.cloud.google.com/dataplex/docs/transition-to-dataplex-catalog)
 
 [Docs: concepts overview](https://cloud.google.com/data-catalog/docs/concepts/overview)
+# Knowledge Catalog
+
+# Dataplex Data Quality
+
+# Dataplex Lineage
